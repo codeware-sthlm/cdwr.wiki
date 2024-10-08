@@ -12,5 +12,7 @@ npx nx login
 
 and follow the instructions.
 
-#### Read more
+
+**Read more**
+
 https://nx.dev/ci/recipes/security/personal-access-tokens#nx-cloud-and-personal-access-tokens
