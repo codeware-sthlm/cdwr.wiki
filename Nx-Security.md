@@ -1,4 +1,4 @@
-### Nx Cloud - Personal Access Token
+### Nx Cloud
 
 Access to Nx Cloud features is not allowed for anyone who clones the repository.   
 This has been setup in the [Nx Cloud Access Control](https://cloud.nx.app/orgs/5e9d6b13cf26a900059b776b/workspaces/6705466d4003f9515ff74f33/settings/access) page.
